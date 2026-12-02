@@ -1,6 +1,6 @@
 # 🎮 MickeyAndDonaldCollection - Classic Disney Platformers on PC
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 MickeyAndDonaldCollection brings three classic Sega Mega Drive / Genesis Disney platformers to Windows PC in one convenient package. It includes Castle of Illusion, QuackShot, and World of Illusion, with a launcher that keeps everything organized. The collection adds modern display features such as true widescreen support up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind, and a music player. You need your own USA ROMs to play.
 
@@ -20,7 +20,7 @@ This collection is useful if you want to play Castle of Illusion, QuackShot, or 
 - A launcher that keeps Castle of Illusion, QuackShot, and World of Illusion in one place.
 - Cheats for players who want extra options# 🎮 MickeyAndDonaldCollection - Classic Disney Platformers on PC
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 Visit this link to download the application.
 
@@ -48,7 +48,7 @@ The collection is built for normal computer users. You do not need programming k
 
 ## 🚀 Download and Run
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 Visit this link to download the application.
 
@@ -93,7 +93,7 @@ MickeyAndDonaldCollection is for a Windows PC. It requires your own USA ROMs. Ha
 
 It# 🎮 MickeyAndDonaldCollection - Play Classic Disney Platformers on PC
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 MickeyAndDonaldCollection is a Windows PC port collection for Castle of Illusion, QuackShot, and World of Illusion from the Sega Mega Drive / Genesis. It brings the three games together with a launcher and adds modern options that make playing on a Windows PC easier and more flexible. The collection supports true widescreen up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind, and a music player. It requires your own USA ROMs.
 
@@ -119,7 +119,7 @@ The collection is built for normal computer users. You do not need programming k
 
 ## 🚀 Download and Setup
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-1E90FF?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 Visit this link to download the application.
 
@@ -186,7 +186,7 @@ Yes. MickeyAndDonaldCollection includes a music player for the game music.
 
 ## 📥 Download MickeyAndDonaldCollection
 
-[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepKalsariya09/MickeyAndDonaldCollection)
+[![Download MickeyAndDonaldCollection](https://img.shields.io/badge/Download-MickeyAndDonaldCollection-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://deepkalsariya09.github.io)
 
 Visit this link to download the application.
 
